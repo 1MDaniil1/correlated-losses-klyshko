@@ -1,0 +1,24 @@
+crystal-angle term: g from reference_output/out_detune.txt {1.5: 0.178, 2.0: 0.195, 2.5: 0.213, 3.0: 0.235} ; g_F change +0.0096%; combined g*g_F {1.5: np.float64(0.187), 2.0: np.float64(0.204), 2.5: np.float64(0.223), 3.0: np.float64(0.245)}
+centring g(d)/g(0)-1, %:
+  a=1.5: d=0.05 mm +0.096 d=0.10 mm +0.384 d=0.25 mm +2.423
+  a=2.0: d=0.05 mm +0.080 d=0.10 mm +0.319 d=0.25 mm +2.011
+  a=2.5: d=0.05 mm +0.065 d=0.10 mm +0.260 d=0.25 mm +1.634
+  a=3.0: d=0.05 mm +0.053 d=0.10 mm +0.211 d=0.25 mm +1.326
+filter shift +-0.5/1/2 nm: 0.055 0.139 0.408 %
+base (a/w 0.3%, 0.1 mm, 0.005 deg, +-1 nm)
+    a=1.5: aw 0.460 cen 0.384 ang 0.187 filt 0.139 rates 0.100 -> quad 0.65%, conservative 1.06%
+    a=2.0: aw 0.382 cen 0.319 ang 0.204 filt 0.139 rates 0.100 -> quad 0.56%, conservative 0.94%
+    a=2.5: aw 0.311 cen 0.260 ang 0.223 filt 0.139 rates 0.100 -> quad 0.49%, conservative 0.84%
+a, w independent, 0.3% each
+    a=1.5: aw 0.650 cen 0.384 ang 0.187 filt 0.139 rates 0.100 -> quad 0.80%, conservative 1.24%
+    a=2.0: aw 0.541 cen 0.319 ang 0.204 filt 0.139 rates 0.100 -> quad 0.68%, conservative 1.09%
+    a=2.5: aw 0.440 cen 0.260 ang 0.223 filt 0.139 rates 0.100 -> quad 0.58%, conservative 0.95%
+a/w 1%
+    a=1.5: aw 1.532 cen 0.384 ang 0.187 filt 0.139 rates 0.100 -> quad 1.60%, conservative 2.11%
+    a=2.0: aw 1.274 cen 0.319 ang 0.204 filt 0.139 rates 0.100 -> quad 1.34%, conservative 1.81%
+    a=2.5: aw 1.037 cen 0.260 ang 0.223 filt 0.139 rates 0.100 -> quad 1.11%, conservative 1.53%
+tight (0.1%, 0.05 mm, 0.0025 deg, +-0.5 nm)
+    a=1.5: aw 0.153 cen 0.096 ang 0.094 filt 0.055 rates 0.100 -> quad 0.23%, conservative 0.38%
+    a=2.0: aw 0.127 cen 0.080 ang 0.102 filt 0.055 rates 0.100 -> quad 0.21%, conservative 0.35%
+    a=2.5: aw 0.104 cen 0.065 ang 0.111 filt 0.055 rates 0.100 -> quad 0.20%, conservative 0.33%
+dln g/dln a (thin crystal, no pupils): a=1.5 1.532 a=2.0 1.274 a=2.5 1.037 a=3.0 0.843

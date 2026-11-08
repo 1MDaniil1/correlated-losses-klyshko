@@ -1,0 +1,8 @@
+a=1.5 mm done
+a=2.0 mm done
+a=3.0 mm done
+nominal (dk0=0, no shifts): a=1.5: +0.0043%, a=2.0: +0.0046%, a=3.0: +0.0050%
+max |dev| for |dk0L/2|<=0.5, |shifts|<=2.5 nm (budget tolerances): +0.032% at a=3.0, dk0L/2=+0.5, shifts (+2.5,-2.5)
+max |dev| for |dk0L/2|<=1, |shifts|<=2.5 nm: -0.035% at a=3.0, dk0L/2=+1, shifts (-2.5,+0)
+max |dev| for |dk0L/2|<=1, |shifts|<=5 nm: +0.085% at a=3.0, dk0L/2=+1, shifts (+5,-5)
+max |dev| for |dk0L/2|<=2, |shifts|<=5 nm: -0.319% at a=3.0, dk0L/2=+2, shifts (-5,-5)

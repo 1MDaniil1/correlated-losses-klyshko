@@ -1,0 +1,19 @@
+# Python environments and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+
+# Matplotlib cache and temporary calculation outputs
+.matplotlib/
+calc_en/out_*.txt
+calc_en/*.json
+calc_en/*.png
+
+# Generated raster figures; committed PDF figures are the review copies
+fig_en/*.png

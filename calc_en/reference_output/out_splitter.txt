@@ -1,0 +1,13 @@
+g=1.0 exact-check 0.0e+00 2.2e-16 | linear error eta1 +4.18%  eta2 +0.56% | analytic +4.18% +0.56%
+g=1.5 exact-check -2.2e-16 -3.3e-16 | linear error eta1 +2.75%  eta2 +0.37% | analytic +2.75% +0.37%
+g=2.0 exact-check -1.1e-16 -1.1e-16 | linear error eta1 +2.05%  eta2 +0.28% | analytic +2.05% +0.28%
+g=3.0 exact-check 2.2e-16 2.2e-16 | linear error eta1 +1.35%  eta2 +0.19% | analytic +1.35% +0.19%
+NPBS T=R=0.5 kR=0.1 g=1: (NC/NR) g / kT = 0.5128  (2T/(2-kR R/g)=0.5128)
+NPBS T=R=0.5 kR=0.1 g=3: (NC/NR) g / kT = 0.5042  (2T/(2-kR R/g)=0.5042)
+NPBS T=R=0.5 kR=0.3 g=1: (NC/NR) g / kT = 0.5405  (2T/(2-kR R/g)=0.5405)
+NPBS T=R=0.5 kR=0.3 g=3: (NC/NR) g / kT = 0.5128  (2T/(2-kR R/g)=0.5128)
+NPBS T=R=0.5 kR=0.6 g=1: (NC/NR) g / kT = 0.5882  (2T/(2-kR R/g)=0.5882)
+NPBS T=R=0.5 kR=0.6 g=3: (NC/NR) g / kT = 0.5263  (2T/(2-kR R/g)=0.5263)
+dT=+-0.02: error kT +0.023%, kR +0.023%  (<(Om/Omb)^2>=0.166)
+dT=+-0.05: error kT +0.146%, kR +0.141%  (<(Om/Omb)^2>=0.166)
+dT=+-0.10: error kT +0.582%, kR +0.563%  (<(Om/Omb)^2>=0.166)

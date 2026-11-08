@@ -1,0 +1,160 @@
+B= 1 x0=-2.0 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D +1.747%  direct +1.759%  diff 0.012 pp
+B= 1 x0=-2.0 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D +2.525%  direct +2.540%  diff 0.015 pp
+B= 1 x0=-2.0 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D +0.437%  direct +0.437%  diff 0.001 pp
+B= 1 x0=-2.0 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D +0.631%  direct +0.632%  diff 0.001 pp
+B= 1 x0=-1.0 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D +0.653%  direct +0.648%  diff 0.005 pp
+B= 1 x0=-1.0 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D +0.944%  direct +0.924%  diff 0.021 pp
+B= 1 x0=-1.0 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D +0.163%  direct +0.163%  diff 0.000 pp
+B= 1 x0=-1.0 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D +0.236%  direct +0.235%  diff 0.001 pp
+B= 1 x0=-0.5 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D +0.310%  direct +0.302%  diff 0.008 pp
+B= 1 x0=-0.5 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D +0.447%  direct +0.422%  diff 0.025 pp
+B= 1 x0=-0.5 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D +0.077%  direct +0.077%  diff 0.000 pp
+B= 1 x0=-0.5 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D +0.112%  direct +0.110%  diff 0.002 pp
+B= 1 x0=+0.0 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D +0.000%  direct -0.008%  diff 0.008 pp
+B= 1 x0=+0.0 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D +0.000%  direct -0.025%  diff 0.026 pp
+B= 1 x0=+0.0 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D +0.000%  direct -0.000%  diff 0.000 pp
+B= 1 x0=+0.0 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D +0.000%  direct -0.002%  diff 0.002 pp
+B= 1 x0=+0.5 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D -0.309%  direct -0.316%  diff 0.007 pp
+B= 1 x0=+0.5 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D -0.447%  direct -0.470%  diff 0.023 pp
+B= 1 x0=+0.5 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D -0.077%  direct -0.078%  diff 0.000 pp
+B= 1 x0=+0.5 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D -0.112%  direct -0.113%  diff 0.002 pp
+B= 1 x0=+1.0 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D -0.653%  direct -0.657%  diff 0.004 pp
+B= 1 x0=+1.0 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D -0.943%  direct -0.961%  diff 0.018 pp
+B= 1 x0=+1.0 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D -0.163%  direct -0.163%  diff 0.000 pp
+B= 1 x0=+1.0 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D -0.236%  direct -0.237%  diff 0.001 pp
+B= 1 x0=+2.0 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D -1.745%  direct -1.731%  diff 0.014 pp
+B= 1 x0=+2.0 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D -2.523%  direct -2.503%  diff 0.020 pp
+B= 1 x0=+2.0 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D -0.436%  direct -0.435%  diff 0.001 pp
+B= 1 x0=+2.0 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D -0.630%  direct -0.629%  diff 0.001 pp
+B= 1 x0=+2.8 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D -5.759%  direct -5.583%  diff 0.176 pp
+B= 1 x0=+2.8 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D -8.324%  direct -7.998%  diff 0.326 pp
+B= 1 x0=+2.8 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D -1.443%  direct -1.431%  diff 0.012 pp
+B= 1 x0=+2.8 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D -2.085%  direct -2.065%  diff 0.020 pp
+B= 5 x0=-2.0 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D +1.765%  direct +1.777%  diff 0.013 pp
+B= 5 x0=-2.0 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D +2.551%  direct +2.566%  diff 0.015 pp
+B= 5 x0=-2.0 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D +0.441%  direct +0.442%  diff 0.001 pp
+B= 5 x0=-2.0 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D +0.637%  direct +0.638%  diff 0.001 pp
+B= 5 x0=-1.0 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D +0.661%  direct +0.655%  diff 0.005 pp
+B= 5 x0=-1.0 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D +0.955%  direct +0.935%  diff 0.020 pp
+B= 5 x0=-1.0 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D +0.165%  direct +0.165%  diff 0.000 pp
+B= 5 x0=-1.0 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D +0.239%  direct +0.237%  diff 0.001 pp
+B= 5 x0=-0.5 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D +0.316%  direct +0.308%  diff 0.008 pp
+B= 5 x0=-0.5 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D +0.457%  direct +0.432%  diff 0.025 pp
+B= 5 x0=-0.5 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D +0.079%  direct +0.078%  diff 0.000 pp
+B= 5 x0=-0.5 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D +0.114%  direct +0.113%  diff 0.002 pp
+B= 5 x0=+0.0 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D +0.006%  direct -0.002%  diff 0.008 pp
+B= 5 x0=+0.0 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D +0.009%  direct -0.016%  diff 0.026 pp
+B= 5 x0=+0.0 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D +0.002%  direct +0.001%  diff 0.000 pp
+B= 5 x0=+0.0 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D +0.002%  direct +0.001%  diff 0.002 pp
+B= 5 x0=+0.5 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D -0.303%  direct -0.309%  diff 0.007 pp
+B= 5 x0=+0.5 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D -0.437%  direct -0.461%  diff 0.024 pp
+B= 5 x0=+0.5 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D -0.076%  direct -0.076%  diff 0.000 pp
+B= 5 x0=+0.5 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D -0.109%  direct -0.111%  diff 0.002 pp
+B= 5 x0=+1.0 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D -0.645%  direct -0.649%  diff 0.004 pp
+B= 5 x0=+1.0 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D -0.932%  direct -0.950%  diff 0.018 pp
+B= 5 x0=+1.0 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D -0.161%  direct -0.161%  diff 0.000 pp
+B= 5 x0=+1.0 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D -0.233%  direct -0.234%  diff 0.001 pp
+B= 5 x0=+2.0 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D -1.728%  direct -1.714%  diff 0.014 pp
+B= 5 x0=+2.0 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D -2.497%  direct -2.478%  diff 0.019 pp
+B= 5 x0=+2.0 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D -0.432%  direct -0.431%  diff 0.001 pp
+B= 5 x0=+2.0 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D -0.624%  direct -0.623%  diff 0.001 pp
+B= 5 x0=+2.8 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D -5.598%  direct -5.431%  diff 0.167 pp
+B= 5 x0=+2.8 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D -8.091%  direct -7.782%  diff 0.309 pp
+B= 5 x0=+2.8 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D -1.402%  direct -1.391%  diff 0.011 pp
+B= 5 x0=+2.8 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D -2.027%  direct -2.007%  diff 0.019 pp
+B=10 x0=-2.0 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D +1.819%  direct +1.833%  diff 0.014 pp
+B=10 x0=-2.0 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D +2.629%  direct +2.647%  diff 0.018 pp
+B=10 x0=-2.0 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D +0.455%  direct +0.456%  diff 0.001 pp
+B=10 x0=-2.0 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D +0.657%  direct +0.658%  diff 0.001 pp
+B=10 x0=-1.0 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D +0.684%  direct +0.679%  diff 0.005 pp
+B=10 x0=-1.0 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D +0.989%  direct +0.969%  diff 0.020 pp
+B=10 x0=-1.0 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D +0.171%  direct +0.171%  diff 0.000 pp
+B=10 x0=-1.0 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D +0.247%  direct +0.246%  diff 0.001 pp
+B=10 x0=-0.5 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D +0.336%  direct +0.329%  diff 0.007 pp
+B=10 x0=-0.5 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D +0.486%  direct +0.461%  diff 0.025 pp
+B=10 x0=-0.5 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D +0.084%  direct +0.084%  diff 0.000 pp
+B=10 x0=-0.5 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D +0.121%  direct +0.120%  diff 0.002 pp
+B=10 x0=+0.0 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D +0.026%  direct +0.018%  diff 0.008 pp
+B=10 x0=+0.0 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D +0.037%  direct +0.011%  diff 0.026 pp
+B=10 x0=+0.0 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D +0.006%  direct +0.006%  diff 0.000 pp
+B=10 x0=+0.0 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D +0.009%  direct +0.008%  diff 0.002 pp
+B=10 x0=+0.5 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D -0.282%  direct -0.289%  diff 0.007 pp
+B=10 x0=+0.5 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D -0.408%  direct -0.432%  diff 0.024 pp
+B=10 x0=+0.5 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D -0.070%  direct -0.071%  diff 0.000 pp
+B=10 x0=+0.5 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D -0.102%  direct -0.103%  diff 0.002 pp
+B=10 x0=+1.0 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D -0.621%  direct -0.625%  diff 0.004 pp
+B=10 x0=+1.0 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D -0.898%  direct -0.916%  diff 0.018 pp
+B=10 x0=+1.0 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D -0.155%  direct -0.155%  diff 0.000 pp
+B=10 x0=+1.0 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D -0.224%  direct -0.225%  diff 0.001 pp
+B=10 x0=+2.0 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D -1.672%  direct -1.659%  diff 0.013 pp
+B=10 x0=+2.0 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D -2.416%  direct -2.399%  diff 0.017 pp
+B=10 x0=+2.0 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D -0.418%  direct -0.417%  diff 0.001 pp
+B=10 x0=+2.0 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D -0.604%  direct -0.603%  diff 0.001 pp
+B=10 x0=+2.8 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D -5.108%  direct -4.967%  diff 0.141 pp
+B=10 x0=+2.8 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D -7.383%  direct -7.118%  diff 0.265 pp
+B=10 x0=+2.8 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D -1.279%  direct -1.270%  diff 0.009 pp
+B=10 x0=+2.8 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D -1.849%  direct -1.832%  diff 0.016 pp
+B=20 x0=-2.0 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D +2.013%  direct +2.033%  diff 0.020 pp
+B=20 x0=-2.0 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D +2.910%  direct +2.940%  diff 0.030 pp
+B=20 x0=-2.0 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D +0.503%  direct +0.504%  diff 0.001 pp
+B=20 x0=-2.0 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D +0.727%  direct +0.729%  diff 0.002 pp
+B=20 x0=-1.0 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D +0.774%  direct +0.770%  diff 0.004 pp
+B=20 x0=-1.0 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D +1.119%  direct +1.101%  diff 0.018 pp
+B=20 x0=-1.0 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D +0.193%  direct +0.193%  diff 0.000 pp
+B=20 x0=-1.0 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D +0.280%  direct +0.278%  diff 0.001 pp
+B=20 x0=-0.5 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D +0.414%  direct +0.407%  diff 0.007 pp
+B=20 x0=-0.5 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D +0.599%  direct +0.575%  diff 0.024 pp
+B=20 x0=-0.5 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D +0.103%  direct +0.103%  diff 0.000 pp
+B=20 x0=-0.5 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D +0.150%  direct +0.148%  diff 0.001 pp
+B=20 x0=+0.0 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D +0.101%  direct +0.094%  diff 0.008 pp
+B=20 x0=+0.0 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D +0.147%  direct +0.121%  diff 0.026 pp
+B=20 x0=+0.0 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D +0.025%  direct +0.025%  diff 0.000 pp
+B=20 x0=+0.0 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D +0.037%  direct +0.035%  diff 0.002 pp
+B=20 x0=+0.5 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D -0.201%  direct -0.208%  diff 0.007 pp
+B=20 x0=+0.5 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D -0.290%  direct -0.315%  diff 0.024 pp
+B=20 x0=+0.5 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D -0.050%  direct -0.051%  diff 0.000 pp
+B=20 x0=+0.5 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D -0.073%  direct -0.074%  diff 0.002 pp
+B=20 x0=+1.0 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D -0.524%  direct -0.529%  diff 0.005 pp
+B=20 x0=+1.0 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D -0.758%  direct -0.777%  diff 0.020 pp
+B=20 x0=+1.0 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D -0.131%  direct -0.131%  diff 0.000 pp
+B=20 x0=+1.0 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D -0.189%  direct -0.191%  diff 0.001 pp
+B=20 x0=+2.0 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D -1.448%  direct -1.440%  diff 0.008 pp
+B=20 x0=+2.0 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D -2.093%  direct -2.085%  diff 0.009 pp
+B=20 x0=+2.0 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D -0.362%  direct -0.361%  diff 0.000 pp
+B=20 x0=+2.0 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D -0.523%  direct -0.523%  diff 0.000 pp
+B=20 x0=+2.8 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D -3.562%  direct -3.486%  diff 0.077 pp
+B=20 x0=+2.8 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D -5.149%  direct -4.997%  diff 0.152 pp
+B=20 x0=+2.8 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D -0.891%  direct -0.886%  diff 0.005 pp
+B=20 x0=+2.8 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D -1.288%  direct -1.279%  diff 0.009 pp
+B=50 x0=-2.0 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D +1.745%  direct +1.772%  diff 0.027 pp
+B=50 x0=-2.0 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D +2.522%  direct +2.581%  diff 0.059 pp
+B=50 x0=-2.0 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D +0.436%  direct +0.438%  diff 0.002 pp
+B=50 x0=-2.0 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D +0.631%  direct +0.634%  diff 0.004 pp
+B=50 x0=-1.0 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D +0.935%  direct +0.936%  diff 0.001 pp
+B=50 x0=-1.0 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D +1.352%  direct +1.348%  diff 0.004 pp
+B=50 x0=-1.0 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D +0.234%  direct +0.234%  diff 0.000 pp
+B=50 x0=-1.0 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D +0.338%  direct +0.338%  diff 0.000 pp
+B=50 x0=-0.5 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D +0.630%  direct +0.627%  diff 0.003 pp
+B=50 x0=-0.5 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D +0.911%  direct +0.899%  diff 0.013 pp
+B=50 x0=-0.5 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D +0.157%  direct +0.157%  diff 0.000 pp
+B=50 x0=-0.5 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D +0.228%  direct +0.227%  diff 0.001 pp
+B=50 x0=+0.0 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D +0.375%  direct +0.370%  diff 0.005 pp
+B=50 x0=+0.0 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D +0.542%  direct +0.526%  diff 0.016 pp
+B=50 x0=+0.0 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D +0.094%  direct +0.093%  diff 0.000 pp
+B=50 x0=+0.0 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D +0.136%  direct +0.135%  diff 0.001 pp
+B=50 x0=+0.5 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D +0.152%  direct +0.146%  diff 0.005 pp
+B=50 x0=+0.5 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D +0.219%  direct +0.202%  diff 0.017 pp
+B=50 x0=+0.5 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D +0.038%  direct +0.038%  diff 0.000 pp
+B=50 x0=+0.5 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D +0.055%  direct +0.054%  diff 0.001 pp
+B=50 x0=+1.0 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D -0.052%  direct -0.057%  diff 0.005 pp
+B=50 x0=+1.0 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D -0.075%  direct -0.091%  diff 0.016 pp
+B=50 x0=+1.0 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D -0.013%  direct -0.013%  diff 0.000 pp
+B=50 x0=+1.0 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D -0.019%  direct -0.020%  diff 0.001 pp
+B=50 x0=+2.0 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D -0.418%  direct -0.420%  diff 0.002 pp
+B=50 x0=+2.0 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D -0.604%  direct -0.613%  diff 0.009 pp
+B=50 x0=+2.0 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D -0.104%  direct -0.105%  diff 0.000 pp
+B=50 x0=+2.0 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D -0.151%  direct -0.152%  diff 0.001 pp
+B=50 x0=+2.8 z=2 a=1.5 (a+2w)/z=2.75 mrad: k2D -0.670%  direct -0.668%  diff 0.002 pp
+B=50 x0=+2.8 z=2 a=3.0 (a+2w)/z=3.50 mrad: k2D -0.968%  direct -0.966%  diff 0.002 pp
+B=50 x0=+2.8 z=4 a=1.5 (a+2w)/z=1.38 mrad: k2D -0.167%  direct -0.167%  diff 0.000 pp
+B=50 x0=+2.8 z=4 a=3.0 (a+2w)/z=1.75 mrad: k2D -0.242%  direct -0.242%  diff 0.000 pp

@@ -1,0 +1,7 @@
+(a) type I: Gbar(1.5 mrad)/Gbar(0) - 1 = +1.33%
+(b) type II: kappa_theta on axis (azimuthal average, theta = 0.1 mrad) = -57 rad^-2 (-39 at 1 mrad); |kappa_theta| D/z^2 <= 0.0092% for a <= 3 mm, w = 2 mm, z = 2 m
+(c) (1-eps^2)^2 at the band edge = 0.9970 (change 0.30%); kappa_theta 5977 -> 5974 rad^-2 (-0.06%)
+(d) dk0L/2 = 1.5 (0.0226 deg external): peaks 633.2 and 667.7 nm, (dlam/2)^2 per degree = 1.31e+04 nm^2
+(d) dk0L/2 = 2.0 (0.0301 deg external): peaks 630.7 and 670.5 nm, (dlam/2)^2 per degree = 1.31e+04 nm^2
+(d) dk0L/2 = 3.0 (0.0452 deg external): peaks 626.5 and 675.3 nm, (dlam/2)^2 per degree = 1.31e+04 nm^2
+(d) dk0L/2 = 4.4 (0.0663 deg external): peaks 621.8 and 680.9 nm, (dlam/2)^2 per degree = 1.32e+04 nm^2

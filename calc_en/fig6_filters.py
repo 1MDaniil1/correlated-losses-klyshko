@@ -1,0 +1,30 @@
+import os, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import numpy as np
+from figstyle import *
+FIG = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'fig_en')
+from filters import F, Tmax, spec, err_pbs, Om, la
+fig, axs = plt.subplots(1, 2, figsize=(14*CM, 5.6*CM))
+ax = axs[0]
+S0 = spec(0)
+sh = np.linspace(-8, 8, 161)
+both = np.array([err_pbs(S0, 650+s, 650+s)[0] for s in sh])
+one = np.array([err_pbs(S0, 650+s, 650.) for s in sh])
+ax.plot(sh, 100*both, color=C1, label='both filters')
+ax.plot(sh, 100*one[:, 0], color=C2, ls='--', label=r'filter $T$: $\eta_T$')
+ax.plot(sh, 100*one[:, 1], color=C3, ls='-.', label=r'filter $T$: $\eta_R$')
+ax.set_xlim(-8, 8); ax.set_ylim(-7, 0.5); ax.set_xlabel(r'$\delta\lambda_c$, nm'); ax.set_ylabel(r'error in $\eta$, %')
+ax.legend(loc='lower center', fontsize=7, handlelength=1.6)
+comma(ax); letter(ax, 'a')
+ax = axs[1]
+d = np.linspace(-5, 6, 221)
+e = np.array([err_pbs(spec(x))[0] for x in d])
+ax.plot(d, 100*e, color=C1)
+ax.set_xlim(-5, 6); ax.set_ylim(-35, 2); ax.set_xlabel(r'$\Delta k_0L/2$'); ax.set_ylabel(r'error in $\eta$, %')
+sec = ax.secondary_xaxis('top', functions=(lambda x: x/0.664*0.01, lambda y: y/0.01*0.664))
+sec.set_xlabel(r'$\delta\theta_{\rm ext}$, deg', fontsize=8.5); sec.tick_params(labelsize=8)
+sec.xaxis.set_major_formatter(FuncFormatter(lambda v, p: ('{:g}'.format(round(v, 3))).replace('-', '−')))
+ax.tick_params(top=False)
+comma(ax); letter(ax, 'b', y=0.12)
+fig.tight_layout(w_pad=1.2)
+fig.savefig(FIG+'/fig6_filters.pdf'); fig.savefig(FIG+'/fig6_filters.png', dpi=300)
+i = np.argmin(e); print('min error %.2f%% at dk0L/2=%.2f'%(100*e[i], d[i]))

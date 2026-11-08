@@ -1,0 +1,15 @@
+f=16 mm  Rd=6.25 mm : a=0.50:+0.00% a=0.75:+0.00% a=1.00:-0.00% a=1.50:-0.00% a=2.00:-0.00% a=2.50:-0.00% a=3.00:-0.02%
+f=25 mm  Rd=4.00 mm : a=0.50:-0.06% a=0.75:-0.09% a=1.00:-0.14% a=1.50:-0.42% a=2.00:-1.15% a=2.50:-2.89% a=3.00:-6.31%
+f=35 mm  Rd=2.86 mm : a=0.50:-2.13% a=0.75:-2.73% a=1.00:-3.68% a=1.50:-6.97% a=2.00:-12.50% a=2.50:-20.45% a=3.00:-30.23%
+f=50 mm  Rd=2.00 mm : a=0.50:-15.27% a=0.75:-17.39% a=1.00:-20.32% a=1.50:-28.38% a=2.00:-38.63% a=2.50:-44.66% a=3.00:-44.07%
+offset 10um a=1.5: -0.004%
+offset 10um a=3.0: -0.170%
+pupil a=1.00: singles 100.0%, coinc 100.0%, g change +0.00%
+pupil a=2.00: singles 100.0%, coinc 100.0%, g change +0.00%
+pupil a=2.50: singles 100.0%, coinc 100.0%, g change -0.00%
+pupil a=2.75: singles 99.1%, coinc 100.0%, g change -0.90%
+pupil a=3.00: singles 86.5%, coinc 86.5%, g change +0.06%
+pupil a=3.50: singles 63.6%, coinc 56.4%, g change +12.75%
+pupil a=4.00: singles 48.7%, coinc 39.7%, g change +22.76%
+pupil a=4.50: singles 38.6%, coinc 29.5%, g change +31.02%
+R_o/m = 2.791 mm

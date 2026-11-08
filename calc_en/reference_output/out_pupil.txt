@@ -1,0 +1,5 @@
+a=1.50 mm: pupil effect +0.000%, dln g/dln R_o +0.000, dln g/dln a (with pupils) -1.528
+a=2.00 mm: pupil effect +0.000%, dln g/dln R_o +0.000, dln g/dln a (with pupils) -1.287
+a=2.50 mm: pupil effect +0.000%, dln g/dln R_o +0.000, dln g/dln a (with pupils) -1.034
+a=2.75 mm: pupil effect -0.877%, dln g/dln R_o +0.583, dln g/dln a (with pupils) -1.503
+a=3.00 mm: pupil effect -0.003%, dln g/dln R_o -0.843, dln g/dln a (with pupils) -0.008

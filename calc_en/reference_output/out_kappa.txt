@@ -1,0 +1,13 @@
+dk0L/2=+0: 1 nm: 4, 5 nm: 102, 10 nm: 408, 20 nm: 1614, 50 nm: 5977
+dk0L/2=+1: 1 nm: -10376, 5 nm: -10255, 10 nm: -9874, 20 nm: -8336, 50 nm: -811
+dk0L/2=-1: 1 nm: 10386, 5 nm: 10507, 10 nm: 10883, 20 nm: 12312, 50 nm: 14886
+band 50 nm:
+  dk0L/2=-0.660: kappa_theta = 11483 rad^-2
+  dk0L/2=-0.330: kappa_theta = 8583 rad^-2
+  dk0L/2=-0.165: kappa_theta = 7249 rad^-2
+  dk0L/2=+0.000: kappa_theta = 5977 rad^-2
+  dk0L/2=+0.165: kappa_theta = 4760 rad^-2
+  dk0L/2=+0.330: kappa_theta = 3588 rad^-2
+  dk0L/2=+0.660: kappa_theta = 1359 rad^-2
+  dk0L/2=+0.900: kappa_theta = -184 rad^-2
+  dk0L/2=+1.000: kappa_theta = -811 rad^-2

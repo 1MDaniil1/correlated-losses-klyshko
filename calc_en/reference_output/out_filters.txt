@@ -1,0 +1,24 @@
+edge 10-90%: 3.79 nm
+partner of 675: 626.79, of 625: 677.08
+PBS-type formula, exact PM: eta err -0.130%  NPBS master: -0.130 -0.130 %
+best common shift +0.85 nm -> -0.095%
+both filters shifted -6 nm: -3.42% (NPBS -3.42%)
+both filters shifted -5 nm: -2.39% (NPBS -2.39%)
+both filters shifted +5 nm: -1.28% (NPBS -1.28%)
+both filters shifted +6 nm: -2.12% (NPBS -2.12%)
+only filter 1 shifted +5 nm: eta1 -1.00%, eta2 -0.24% | NPBS kT -0.98% kR -0.29%
+only filter 1 shifted -5 nm: eta1 -1.83%, eta2 -0.63% | NPBS kT -1.75% kR -0.73%
+dk0L/2=+0.0: PBS-type -0.13%  NPBS -0.13%
+dk0L/2=+0.5: PBS-type -0.41%  NPBS -0.41%
+dk0L/2=+1.0: PBS-type -1.19%  NPBS -1.19%
+dk0L/2=+1.5: PBS-type -2.68%  NPBS -2.68%
+dk0L/2=+2.0: PBS-type -5.22%  NPBS -5.22%
+dk0L/2=+3.0: PBS-type -14.79%  NPBS -14.79%
+dk0L/2=+4.0: PBS-type -27.81%  NPBS -27.81%
+dk0L/2=+4.4: PBS-type -30.14%  NPBS -30.14%
+dk0L/2=+5.0: PBS-type -26.26%  NPBS -26.26%
+dk0L/2=-1.0: PBS-type -0.53%  NPBS -0.53%
+dk0L/2=-2.0: PBS-type -1.92%  NPBS -1.92%
+dk0L/2=-4.0: PBS-type -1.69%  NPBS -1.69%
+type II exact PM: -0.0186%
+dk0 L/2 per 0.01 deg external: 0.664 (n_p=1.666)

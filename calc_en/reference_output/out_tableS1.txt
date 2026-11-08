@@ -1,0 +1,5 @@
+type I (e->oo): theta0 = 36.67 deg, pump walk-off = 4.50 deg (rho_p L = 0.393 mm)
+type II (e->oe): theta0 = 54.46 deg, pump walk-off = 4.23 deg (rho_p L = 0.370 mm)
+   e-photon walk-off = 3.86 deg
+   k'_e - k'_o = -287.9 fs/mm
+k''_o(650 nm) = 102.0 fs^2/mm

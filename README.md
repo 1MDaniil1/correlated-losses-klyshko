@@ -17,10 +17,6 @@ are intentionally not included in this code-only repository.
 - FreeSerif is needed to reproduce the figures with the intended typography.
   On Debian/Ubuntu, install it with `sudo apt install fonts-freefont-ttf`.
 
-The full workflow for this English version has not yet been rerun in the
-Python 3.14.4 environment. Minor last-digit floating-point differences may
-occur on other platforms or library builds.
-
 ## Set up an environment
 
 From the repository root:

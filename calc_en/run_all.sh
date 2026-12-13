@@ -28,4 +28,9 @@ python3 event_check.py       > out_event.txt
 python3 typeII_check.py      > out_typeII.txt
 python3 prism_check.py       > out_prism.txt
 python3 misc_checks.py       > out_misc.txt
+python3 typeII_full.py       > out_typeII_full.txt   # revision: full model for type II (~20 min)
+python3 mc_budget.py         > out_mc_budget.txt     # revision: Monte Carlo error budget
+python3 fit_sim.py           > out_fit_sim.txt       # revision: simulated fits of N_C(a)
+python3 pump_shape.py        > out_pump_shape.txt    # revision: non-Gaussian virtual pump beam
+python3 defocus.py           > out_defocus.txt       # revision: axial displacement of the active areas
 for f in fig2_splitter fig3_spectra fig4_aperture fig5_objective fig6_filters fig7_budget; do python3 $f.py; done

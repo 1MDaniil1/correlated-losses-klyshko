@@ -14,6 +14,9 @@ are intentionally not included in this code-only repository.
 - Python 3.14.4 with the same pinned scientific-library versions was used to
   verify the deterministic checks in this repository.
 - NumPy 2.5.3, SciPy 1.18.1, and Matplotlib 3.11.2 (see `requirements.txt`).
+- The reference outputs of the scripts added in the revision (`typeII_full.py`,
+  `mc_budget.py`, `fit_sim.py`, `pump_shape.py`, `defocus.py`) were generated
+  with Python 3.13.18 and the same library versions.
 - FreeSerif is needed to reproduce the figures with the intended typography.
   On Debian/Ubuntu, install it with `sudo apt install fonts-freefont-ttf`.
 
@@ -56,7 +59,7 @@ sh calc_en/run_all.sh
 ```
 
 The script creates intermediate `calc_en/*.json`, `calc_en/out_*.txt`, and
-figure files in `fig_en/`. It takes approximately 75 minutes on a single CPU
+figure files in `fig_en/`. It takes approximately 100 minutes on a single CPU
 core; runtime depends on hardware. Re-running it overwrites those generated
 files and figures.
 
@@ -80,3 +83,17 @@ Some outputs involve Monte Carlo or floating-point calculations. Consult
 [`calc_en/README.md`](calc_en/README.md) and the reference outputs when
 interpreting small numerical differences; byte-for-byte comparison is not
 appropriate for every stochastic result.
+
+## Changes in the revised version
+
+Added in response to the reviewers (see `calc_en/README.md` for the
+correspondence with the manuscript):
+
+- `typeII_full.py`: full model for type-II phase matching;
+- `mc_budget.py`: Monte Carlo error budget;
+- `fit_sim.py`: attainable accuracy of a/w from fits of the coincidence rate;
+- `pump_shape.py`: non-Gaussian virtual pump beam;
+- `defocus.py`: axial displacement of the detector active areas.
+
+`fig7_budget.py` and `fig_en/fig7_budget.pdf` were updated (filter-center bar
+for shifts of ±1–5 nm), and `run_all.sh` runs the new scripts.

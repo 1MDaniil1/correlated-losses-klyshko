@@ -14,7 +14,7 @@ items = [
  ('Ratio $a/w$ (1% uncertainty)', 1.04, 1.53, 2),
  ('Beam centering (0.1–0.25 mm)', 0.26, 2.4, 2),
  ('Crystal angle (0.005–0.03°)', 0.19, 5.1, 2),
- ('Filter center ($\\pm2$–$6$ nm)', 0.035, 3.3, 2),
+ ('Filter center ($\\pm1$–$5$ nm)', 0.14, 2.3, 2),
  ('Dead time ($N_T=10^4$–$10^5$ s$^{-1}$)', 0.043, 0.43, 2),
  ('Afterpulsing ($p_{\\rm ap}\\approx1\\%$)', 0.8, 1.2, 2),
  ('Dark counts ($N^{\\mathrm{d}}_R=250$ s$^{-1}$, $N_R=10^5$–$10^4$ s$^{-1}$)', 0.25, 2.5, 2),

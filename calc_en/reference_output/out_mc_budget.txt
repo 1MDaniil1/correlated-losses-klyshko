@@ -1,0 +1,16 @@
+aperture factor vs Dk0L/2 from reference_output/out_detune.txt
+base (a/w 0.3%, centring 0.1 mm rms, 0.005 deg, 1 nm, rates 0.1%)
+   a=1.5 mm: mean -0.526%, std 0.634%, 95% interval [-1.901, +0.606]%
+   a=2.0 mm: mean -0.463%, std 0.545%, 95% interval [-1.648, +0.506]%
+   a=2.5 mm: mean -0.405%, std 0.467%, 95% interval [-1.424, +0.419]%
+   a=2.0 mm, one at a time: a/w mean +0.003 std 0.382; centring mean -0.318 std 0.316; angle mean -0.094 std 0.165; filters mean -0.050 std 0.088; rates mean +0.000 std 0.100
+tight (a/w 0.1%, 0.05 mm, 0.0025 deg, 0.5 nm, rates 0.1%)
+   a=1.5 mm: mean -0.136%, std 0.217%, 95% interval [-0.581, +0.273]%
+   a=2.0 mm: mean -0.120%, std 0.195%, 95% interval [-0.520, +0.247]%
+   a=2.5 mm: mean -0.105%, std 0.178%, 95% interval [-0.471, +0.228]%
+   a=2.0 mm, one at a time: a/w mean +0.001 std 0.127; centring mean -0.080 std 0.079; angle mean -0.026 std 0.066; filters mean -0.014 std 0.034; rates mean +0.000 std 0.100
+base with a/w 1%
+   a=1.5 mm: mean -0.503%, std 1.581%, 95% interval [-3.567, +2.651]%
+   a=2.0 mm: mean -0.443%, std 1.322%, 95% interval [-3.010, +2.194]%
+   a=2.5 mm: mean -0.388%, std 1.087%, 95% interval [-2.504, +1.776]%
+   a=2.0 mm, one at a time: a/w mean +0.023 std 1.270; centring mean -0.318 std 0.316; angle mean -0.094 std 0.165; filters mean -0.050 std 0.088; rates mean +0.000 std 0.100

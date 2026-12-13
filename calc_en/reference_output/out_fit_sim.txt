@@ -1,0 +1,17 @@
+counts per point 1e+04
+  Poisson only                     a=1.5: g +0.54+-3.41%  a=2.0: g +0.45+-2.84%  a=2.5: g +0.36+-2.31%  | eta from fit (c): +0.339+-2.371%
+  zero offset 10 um                a=1.5: g -1.83+-3.29%  a=2.0: g -1.73+-2.72%  a=2.5: g -1.50+-2.21%  | eta from fit (c): -0.681+-2.321%
+  ellipticity 1%                   a=1.5: g +0.54+-3.39%  a=2.0: g +0.45+-2.82%  a=2.5: g +0.37+-2.29%  | eta from fit (c): +0.342+-2.359%
+  offset 10 um + ellipticity 1%    a=1.5: g -1.84+-3.30%  a=2.0: g -1.74+-2.74%  a=2.5: g -1.51+-2.22%  | eta from fit (c): -0.691+-2.329%
+  + setting repeatability 5 um     a=1.5: g -1.57+-3.42%  a=2.0: g -1.51+-2.83%  a=2.5: g -1.33+-2.30%  | eta from fit (c): -0.510+-2.448%
+counts per point 1e+06
+  Poisson only                     a=1.5: g +0.00+-0.34%  a=2.0: g +0.00+-0.28%  a=2.5: g +0.00+-0.23%  | eta from fit (c): +0.002+-0.238%
+  zero offset 10 um                a=1.5: g -2.30+-0.32%  a=2.0: g -2.11+-0.26%  a=2.5: g -1.82+-0.21%  | eta from fit (c): -0.975+-0.224%
+  ellipticity 1%                   a=1.5: g +0.00+-0.34%  a=2.0: g -0.00+-0.28%  a=2.5: g -0.00+-0.23%  | eta from fit (c): -0.003+-0.237%
+  offset 10 um + ellipticity 1%    a=1.5: g -2.31+-0.32%  a=2.0: g -2.12+-0.27%  a=2.5: g -1.82+-0.22%  | eta from fit (c): -0.983+-0.227%
+  + setting repeatability 5 um     a=1.5: g -2.14+-1.32%  a=2.0: g -1.98+-1.09%  a=2.5: g -1.71+-0.89%  | eta from fit (c): -0.871+-0.945%
+no fit, w exact, offset 10 um + ell. 1%, a=1.5: +1.020%
+no fit, w exact, offset 10 um + ell. 1%, a=2.0: +0.635%
+no fit, w exact, offset 10 um + ell. 1%, a=2.5: +0.413%
+offset fitted, true offset 10 um + ellipticity 1%, 1e+06 counts/point: a=1.5: g -0.04+-0.68%  a=2.0: g -0.03+-0.61%  a=2.5: g -0.03+-0.52%  | eta -0.025+-0.345%, fitted offset 9.9+-2.5 um
+offset fitted, true offset 10 um + ellipticity 1%, 1e+07 counts/point: a=1.5: g -0.01+-0.21%  a=2.0: g -0.01+-0.19%  a=2.5: g -0.01+-0.16%  | eta -0.007+-0.109%, fitted offset 9.9+-0.8 um

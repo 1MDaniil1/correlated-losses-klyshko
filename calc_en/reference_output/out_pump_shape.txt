@@ -1,0 +1,19 @@
+profile                                a    g0      dg_same_m2%  w_fit  resid%  dg_fitted_w%
+Gaussian                               1.5 4.5961    +0.00   2.000   0.00    -0.00
+Gaussian                               2.0 3.0644    +0.00   2.000   0.00    -0.00
+Gaussian                               2.5 2.3670    +0.00   2.000   0.00    -0.00
+super-Gaussian (order 4)               1.5 5.8145   -20.95   2.662  11.67   +25.92
+super-Gaussian (order 4)               2.0 3.5315   -13.23   2.662  11.67   +29.77
+super-Gaussian (order 4)               2.5 2.5685    -7.84   2.662  11.67   +29.47
+flat-top                               1.5 7.1114   -35.37   3.619  13.29   +77.96
+flat-top                               2.0 4.0002   -23.39   3.619  13.29   +89.29
+flat-top                               2.5 2.7167   -12.87   3.619  13.29   +92.38
+TEM00+TEM01+TEM10 (equal power)        1.5 5.1877   -11.40   2.315   9.42   +11.69
+TEM00+TEM01+TEM10 (equal power)        2.0 3.2894    -6.84   2.315   9.42   +13.41
+TEM00+TEM01+TEM10 (equal power)        2.5 2.4681    -4.09   2.315   9.42   +12.90
+TEM00 80% + TEM01* 20%                 1.5 4.6275    -0.68   2.015   0.19    +0.45
+TEM00 80% + TEM01* 20%                 2.0 3.0781    -0.45   2.015   0.19    +0.50
+TEM00 80% + TEM01* 20%                 2.5 2.3738    -0.28   2.015   0.19    +0.49
+elliptical Gaussian (axes ratio 1.1)   1.5 4.5841    +0.26   1.994   0.06    -0.16
+elliptical Gaussian (axes ratio 1.1)   2.0 3.0589    +0.18   1.994   0.06    -0.17
+elliptical Gaussian (axes ratio 1.1)   2.5 2.3643    +0.12   1.994   0.06    -0.17

@@ -16,7 +16,7 @@ sL = json.load(open('scan_L.json')); sz = json.load(open('scan_z.json'))
 fig, axs = plt.subplots(1, 3, figsize=(16*CM, 5.6*CM))
 ax = axs[0]
 ax.plot(ac/1e3, 100*m1q, color=C1, label='finite length')
-ax.plot(ac/1e3, 100*pert, color=INK, ls='--', lw=1.0, label=r'estimate (16)')
+ax.plot(ac/1e3, 100*pert, color=INK, ls='--', lw=1.0, label=r'estimate (17)')
 ax.plot(A/1e3, [100*h[a]['M3'] for a in A], color=C2, ls='-.', label='full model')
 ax.set_xlabel(r'$a$, mm'); ax.set_ylabel(r'$g/g_0-1$, %'); ax.set_xlim(0.5, 3.2); ax.set_ylim(0, 1.3)
 ax.legend(loc='upper left', fontsize=7, handlelength=1.6, borderaxespad=0.3); comma(ax); letter(ax, 'a')
